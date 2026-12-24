@@ -1,0 +1,39 @@
+@media (max-width:1024px){
+  .grid3{grid-template-columns:repeat(2,1fr)}
+  .grid4{grid-template-columns:repeat(2,1fr)}
+  .gallery{grid-template-columns:repeat(3,1fr)}
+  .fgrid{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:repeat(2,1fr);row-gap:36px}
+  .menu{gap:16px;font-size:.88rem}
+}
+@media (max-width:860px){
+  .burger{display:block}
+  .menu{position:fixed;inset:72px 0 auto;flex-direction:column;align-items:stretch;gap:0;padding:12px 6% 26px;background:rgba(16,16,25,.98);border-bottom:1px solid var(--line);font-size:1.08rem;transform:translateY(-12px);opacity:0;visibility:hidden;transition:transform .3s,opacity .3s,visibility .3s}
+  .menu.open{transform:none;opacity:1;visibility:visible}
+  .menu a:not(.btn){padding:14px 0;border-bottom:1px solid rgba(255,255,255,.07)}
+  .menu-cta{margin-top:18px;min-height:50px}
+  .hero{min-height:auto;padding-top:100px}
+  .hero-in,.about,.pkg,.contact{grid-template-columns:1fr}
+  .hero-art{max-width:460px;margin:10px auto 0}
+  .about{gap:36px}
+  .hero-art video{max-height:min(58vh,520px)}
+}
+@media (max-width:640px){
+  .strip li{gap:18px;font-size:.82rem}.strip ul{gap:6px 18px}
+  .founder{grid-template-columns:1fr}.founder img{max-width:300px;margin:22px auto 0}.f-txt{padding:20px 22px 26px}
+  .grid3,.grid4{grid-template-columns:1fr}
+  .gallery{grid-template-columns:repeat(2,1fr);gap:12px}
+  .cap{padding:30px 10px 10px}.cap b{font-size:.85rem}.cap small{font-size:.7rem}
+  .btn-row .btn{width:100%}
+  .cta-strip{padding:24px;flex-direction:column;align-items:stretch;text-align:center}
+  .two{grid-template-columns:1fr}
+  .form{padding:22px}
+  .fgrid{grid-template-columns:1fr}
+  .fbase{flex-direction:column}
+  .cl li{flex-direction:column;gap:2px}.cl a{text-align:left}
+  .wa-float{right:14px;bottom:14px}.totop{right:20px;bottom:82px}
+  /* vertical timeline */
+  .steps{grid-template-columns:1fr;gap:0;border-left:2px solid var(--line);margin-left:6px}
+  .steps li{border-top:0;padding:0 0 34px 28px}
+  .steps li:before{top:6px;left:-7px}
+}
